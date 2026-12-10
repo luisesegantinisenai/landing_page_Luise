@@ -1,0 +1,356 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f7edae;
+    color: #9a8103;
+}
+
+/* MENU */
+
+header {
+    height: 85px;
+    padding: 0 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f5c92ab0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #534501fe;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #b18a61;
+}
+
+nav {
+    display: flex;
+    gap: 35px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #65574d;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #b18a61;
+}
+
+/* INÍCIO */
+
+.hero {
+    min-height: 570px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 65px 8%;
+    gap: 40px;
+}
+
+.hero-text h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(40px, 5vw, 58px);
+    font-weight: 400;
+    line-height: 1.2;
+    margin: 20px 0;
+}
+
+.hero-text > p:not(.subtitulo) {
+    color: #81746a;
+    line-height: 1.9;
+    margin-bottom: 35px;
+}
+
+.subtitulo {
+    color: #ae8962;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 500;
+}
+
+.hero-image {
+    height: 600px;
+    background: url('https://plus.unsplash.com/premium_photo-1681276170281-cf50a487a1b7?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D') center/cover;
+    border-radius: 180px 180px 0 0;
+}
+
+.botao {
+    display: inline-block;
+    background: #857970;
+    color: white;
+    text-decoration: none;
+    padding: 15px 28px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.botao:hover {
+    background: #534c46;
+}
+
+/* SOBRE */
+
+.sobre {
+    text-align: center;
+    padding: 100px 20%;
+    background: #f2d467b5;
+}
+
+.sobre h2,
+.destaques h2,
+.contato h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+    font-weight: 400;
+    margin: 18px 0;
+}
+
+.sobre > p:last-child {
+    color: #81746a;
+    line-height: 2;
+    max-width: 650px;
+    margin: auto;
+    font-size: 20px;
+}
+
+/* PRODUTOS */
+
+.destaques {
+    text-align: center;
+    padding: 90px 8%;
+}
+
+.descricao {
+    color: #81746a;
+    font-size: 17px;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 45px;
+}
+
+.produto {
+    background: rgb(230, 219, 189);
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+}
+
+.produto img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+}
+
+.produto h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+    font-weight: 400;
+    margin-top: 15px;
+}
+
+.preco {
+    color: #a47c52;
+    margin: 12px 0;
+    font-weight: 500;
+}
+
+.produto button,
+form button {
+    border: none;
+    background: #857970;
+    color: white;
+    padding: 12px 22px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    transition: 0.3s;
+}
+
+.produto button:hover,
+form button:hover {
+    background: #534c46;
+}
+
+/* CONTATO */
+
+.contato {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    padding: 90px 10%;
+    background: #fdde78ab;
+}
+
+.contato h2 {
+    margin-bottom: 20px;
+}
+
+.titulo-contato > p:not(.subtitulo) {
+    color: #82766d;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.informacoes {
+    margin-top: 30px;
+}
+
+.informacoes p {
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: #75675d;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+form label {
+    font-size: 13px;
+}
+
+form input,
+form textarea {
+    padding: 14px;
+    border: 1px solid #e2d9ce;
+    background: white;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #a98768;
+}
+
+form textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #f5c92ab0;
+    color: #534501fe;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #534501fe;
+    font-size: 12px;
+    margin: 12px;
+}
+
+
+.footer-links {
+    margin: 25px 0;
+}
+
+.footer-links a {
+    color: #534501fe;
+    text-decoration: none;
+    font-size: 12px;
+    margin: 0 12px;
+}
+
+.footer-links a:hover {
+    color: #534501fe;
+}
+
+/* CELULARES */
+
+@media (max-width: 768px) {
+
+    header {
+        height: auto;
+        padding: 20px;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 45px 7%;
+    }
+
+    .hero-image {
+        height: 350px;
+    }
+
+    .sobre {
+        padding: 65px 8%;
+    }
+
+    .sobre h2,
+    .destaques h2,
+    .contato h2 {
+        font-size: 33px;
+    }
+
+    .produtos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+    }
+
+    .produto img {
+        height: 210px;
+    }
+
+    .contato {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        gap: 35px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-links a {
+        display: inline-block;
+        margin: 8px;
+    }
+}
